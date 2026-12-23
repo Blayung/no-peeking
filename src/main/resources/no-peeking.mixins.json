@@ -6,6 +6,7 @@
     "compatibilityLevel": "JAVA_25",
     "package": "me.teamaster.nopeeking.mixin",
     "client": [
-        "EditBoxMixin"
+        "EditBoxMixin",
+        "CommandHistoryMixin"
     ]
 }

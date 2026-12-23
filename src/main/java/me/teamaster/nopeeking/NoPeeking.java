@@ -10,6 +10,6 @@ public class NoPeeking implements ClientModInitializer {
 
     public void onInitializeClient() {
         AutoConfig.register(NoPeekingConfig.class, Toml4jConfigSerializer::new);
-        config = AutoConfig.getConfigHolder(NoPeekingConfig.class).getConfig();
+        this.config = AutoConfig.getConfigHolder(NoPeekingConfig.class).getConfig();
     }
 }
