@@ -13,7 +13,8 @@ import me.teamaster.nopeeking.NoPeeking;
 public class CommandHistoryMixin {
     @Inject(method = "addCommand", at = @At("HEAD"), cancellable = true)
     private void addCommand(final String command, CallbackInfo ci) {
-        if (NoPeeking.config.commandsToObfuscate.contains(command) || NoPeeking.config.commandsToObfuscate.contains(command.substring(1))) {
+        String firstPart = command.split(" ")[0];
+        if (NoPeeking.config.commandsToObfuscate.contains(firstPart) || NoPeeking.config.commandsToObfuscate.contains(firstPart.substring(1))) {
             ci.cancel();
         }
     }
